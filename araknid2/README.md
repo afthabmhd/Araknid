@@ -1,7 +1,7 @@
 # Araknid 2.0
 
 Araknid 2.0 turns a codebase into a web of nested blocks that you can read at any depth. This folder holds the new
-version. Araknid v1 (the PyQt5 block editor for C) stays in the repo root, untouched.
+version. Araknid v1 (the PyQt5 block editor for C) is in [`araknid-v1/`](../araknid-v1).
 
 This first slice is the **code web**: it covers the Phase 0 graph engine spike and the map part of Phase 1 in the requirements doc.
 
