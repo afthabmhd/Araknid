@@ -26,13 +26,7 @@ export function Panel(props: {
     }
   }, [block?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (!block && !inside) {
-    return (
-      <aside className="panel empty-panel">
-        <p>Select a block to see its code, connections and details.</p>
-      </aside>
-    );
-  }
+  if (!block && !inside) return null; // the map gets the full width until something is selected
 
   if (inside) {
     return (

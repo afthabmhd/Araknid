@@ -184,8 +184,7 @@ input[type="text"], input:not([type]) {
 
 /* ---------------------------------------------------------------- panel */
 .panel { width: 380px; border-left: 1px solid var(--border); background: var(--surface); display: flex; flex-direction: column; min-height: 0; }
-.empty-panel { padding: 16px; color: var(--muted); font-size: 13px; }
-@media (max-width: 900px) { .empty-panel { display: none; } .panel { width: min(380px, 92vw); } }
+@media (max-width: 900px) { .panel { width: min(380px, 92vw); } }
 .panel-head { display: flex; justify-content: space-between; gap: 8px; padding: 12px 14px 8px; }
 .panel-title { font-weight: 700; font-size: 15px; }
 .tabs { display: flex; gap: 2px; padding: 0 10px; border-bottom: 1px solid var(--border); }
